@@ -2,12 +2,20 @@
 
 <!-- markdownlint-disable MD033 -->
 
-> [!WARNING]
-> **This image is being retired.** The binhex VPN images are being archived and
-> the images will be removed from the registry three months later. Your existing
-> container keeps running, but it will not be updated again.
+> [!NOTE]
+> **This is a fork of [binhex/arch-delugevpn](https://github.com/binhex/arch-delugevpn),**
+> maintained separately after binhex archived his VPN images
+> ([announcement](https://github.com/binhex/documentation/blob/master/docker/various/ARCHIVE.md)). It is published as
+> `ghcr.io/dazzxxx/arch-delugevpn` (amd64 only).
+> It is built on
+> [DazzXXX/arch-int-vpn](https://github.com/DazzXXX/arch-int-vpn), which adds
+> two PIA fixes: OpenVPN no longer tries PIA's website/API IPs as
+> VPN servers, and the port forward check accepts `.privacy.network` endpoint
+> names ([binhex/arch-int-vpn#455](https://github.com/binhex/arch-int-vpn/issues/455)).
+> See [CLAUDE.md](CLAUDE.md) for the changes from upstream and how to rebuild.
+> Please don't report problems with this fork to binhex.
 >
-> [Read the archiving announcement for what this means and how to migrate.](https://github.com/binhex/documentation/blob/master/docker/various/ARCHIVE.md)
+> Original work by binhex, licensed under GPL-3.0.
 
 [Deluge](http://deluge-torrent.org/)
 
@@ -90,7 +98,7 @@ docker run -d \
     -e PUID=<UID for user> \
     -e PGID=<GID for user> \
 
-    binhex/arch-delugevpn
+    ghcr.io/dazzxxx/arch-delugevpn
 
 ```
 
@@ -152,7 +160,7 @@ docker run -d \
     -e UMASK=000 \
     -e PUID=0 \
     -e PGID=0 \
-    binhex/arch-delugevpn
+    ghcr.io/dazzxxx/arch-delugevpn
 ```
 
 ## OpenVPN

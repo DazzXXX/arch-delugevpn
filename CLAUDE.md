@@ -8,8 +8,9 @@ Deluge app image on top of arch-int-vpn. This is the image the Synology NAS runs
 - Workflows: binhex's release/manual workflows removed (they also built the
   `libtorrentv1` branch); replaced by `build.yml`, which builds `master` only.
 - The VPN bug fixes live in arch-int-vpn (see its CLAUDE.md); nothing app-level changed.
-- README.md still shows binhex's image names in its examples; use
-  `ghcr.io/dazzxxx/arch-delugevpn:latest` instead.
+- README.md: binhex's retirement warning replaced by a fork notice (credits
+  binhex, links his archive announcement); `docker run` examples use
+  `ghcr.io/dazzxxx/arch-delugevpn`.
 
 ## Deploying on the NAS
 
