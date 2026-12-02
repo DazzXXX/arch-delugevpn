@@ -1,6 +1,6 @@
-FROM ghcr.io/binhex/arch-int-vpn:latest
+FROM ghcr.io/dazzxxx/arch-int-vpn:latest
 LABEL org.opencontainers.image.authors="binhex"
-LABEL org.opencontainers.image.source="https://github.com/binhex/arch-delugevpn"
+LABEL org.opencontainers.image.source="https://github.com/DazzXXX/arch-delugevpn"
 
 # app name from buildx arg
 ARG APPNAME
